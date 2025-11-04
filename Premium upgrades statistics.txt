@@ -1,0 +1,181 @@
+Premium - P   Support - S   blank - class specific
+
+heavy - weapons - spin up time - 95%
+                - medic healed damage bonus - 500%
+                - ring of flames +
+                - knockback rage - 3x P
+                - projectile penetrate enemmies - 3x P
+                - destroy projectiles 2x P
+
+         - body - damage resistance when below 50% health and spun up - 75%
+                - move speed while deployed - 100% 
+                - ubercharge rate bonus for healer - 300%
+
+Scout - weapons - mini crits on back close range +
+                - fire rate bonus when reduced health - 75%
+                
+         - body - triple jumps - 20x
+                - capture rate - 18x
+
+Soldier - weapons - explosion radius - 100%
+                  - crits when airborne +
+                  - damage when airborne - 1000%
+                  - damage bonus as rage increases up to 25% - 900%
+                  - projectile spread angle penalty - 20%
+                  - self damage push force - 900%
+                  - increased attack speed and smaller blast radius while blast jumping - 20x
+
+           - body - self inflicted blast damage from rocket jump - -95%
+
+Sniper - weapons - damage bonus on headshots - 900%
+                 - damage bonus on full charge - 900%
+                 - knockback resistance - 75%
+                 - explosive headshot radius - 20x P
+                 - bleeding duration - 180s P
+                 - faster power charge - 200%
+
+          - body - no flinching +
+
+Pyro - weapons - damage on burning players - 200%
+               - airblast cost - 95%
+               - health on extinguish - +800
+               - airblast fire rate - 20x
+               - deflection damage multiplier - 40x
+               - flame distance - 400%
+               - airblast force - 900% P
+               - burn damage - 900% P
+               - burn time - 900% P
+               
+        - body - fire resistance - 100%
+               - reveal disguised spy +
+               - mini crits when players burn +
+
+Demo - weapons - blast radius - 900%
+               - active sticky bombs - +76
+               - melee range - 400%
+               - self damage push force - 900%
+               - max charge time decrease - 95%
+               - charge damage increase - 900%
+               - shield recharge rate - 600% P
+               - push force when impact - 100% P
+                    
+        - body - charge duration - +40s
+               - charge meter refil on kills - 100%
+               - charge impact damage - 8000%
+               - turning control - 800%
+               - blast damage from rocket jumps - -95%
+
+Spy - weapons - cloak on hit - 100%
+              - damage bonus while disguised - 900%
+              - robot sapper radius - 3x
+
+      - melee - melee attack speed - 100%
+              - armor penetration - 100% P
+     
+       - body - cloak consume rate decrease - 100%
+              - disguise no burn + 
+              - sapper damage bonus - 900%
+              - sapper health bonus - 900%
+
+Engineer - weapons - building health -  P
+                   - bidirectional teleport + P
+                   - disposable sentry - 36x P
+                   - damage bonus sentry is targeting - 900%
+                   - max metal on wearer - 1900% P
+                   - dispenser range - 3500% P
+                   - max building health - 3500% P
+                   - sentry firing speed - 30% P
+
+            - body - metal regen every 5 seconds - 100 P
+                   - sentry range - 900%
+                   - sentry damage bonus - 900%
+                   - metal on building cost - -95%
+                   - repair rate 900%
+                   - build speed - 95%
+
+Medic - weapons - ubercharge on hit - 36%
+                - enables aoe heal +
+                - overheal expert - 500% overheal, 1000% longer duration P
+                - madmilk syringes 4s + P
+                - ubercharge rate - 900% P
+                - projectile shield ++ P
+                - uber duration - 76s P
+                - canteen specialist - 20s longer duration, -200 cost on canteens (minimum 5)
+        
+         - body - ubercharge retained on death - 100%
+
+all weapons - 
+crits when min crit S
+bonus damage on burning players - 900% S
+mini crit when enemy launched airborne + S
+crits on wet players + S
+victim lose 200% medigun charge on hit + S
+victim lose 200% cloak on hit + S
+primary ammo - 1700% P
+clip size - 1700% P
+reload speed - 75% P - 90% S
+firing speed - 75% P - 90% S
+damage - 900% Scout, Soldier + melee, Demo + melee, Sniper, Pyro P
+health on kill - 700 P
+accuracy - 100% - heavy, engineer pistols, scout, pyro shotguns, spy
+item recharge rate - 95% - items
+melee attack speed - 60% - melee P
+bullets per shot - 900% - heavy, sniper, engineer pistols, scout, pyro shotguns, spy
+projectile penetrate enemy players + P
+movement speed penalty on targets - 35% - Sniper, Scout jarate, madmilk P
+crits on kill - 40s - melee but sharable for all weapons - Demo, Spy melee P
+target engulfed in flames when hit + S
+health on hit - 30 S
+damage vs buildings - 900% S
+speed boost on kill + S
+mini crits on kill for 10s + S
+stun when enemy belt is above eye level + S
+25% base health on kill + S
+40% slow when hitting an enemy for 5s + S
+stun enemy when they wield same weapon + S
+all player connected by medigun beam are hit + S
+50% reload speed when being healed + S
+minicrits when enemy launched airborne by explosions, grapple hooks, rocket packs S
+attacks pierces resistance effects and bonuses +
+
+
+
+Body upgrades Premium:
+movement speed - 140% 
+jump height - 480%
+health regen - 76
+blast resistance - 75%
+fire resistance - 75%
+bullet resistance - 75%
+crit resistance - 90%
+metal regen -   engineer only
+
+Body upgrades Support:
+buff duration - 900%
+blast damage reduction - 95%
+air control - 900%
+damage resistance on ranged attacks - 90%
+health bonus - +1900
+no backstab +
+ammo regen every 5 seconds - 50%
+buff duration - 400%
+100% health from packs on wearer +
+on kill, small health pack dropped +
+allows you to see enemy health +
+amount of charges - 3
+faster weapon switch - 95%
+taunt speed - 350%
+push force resistance - 95%
+health from healers on wearer - 900%
+
+Canteen - crit resistance - 150%
+        - blast resistance - 100%
+        - bullet resistance - 100%
+        - fire resistance - 100%
+        - teleport to spawn +
+        - health regen - 100
+        - small health pack is dropped +
+        - push resistance - 100%
+        - ubercharge 5s + (2x sentry firing speed) +
+        - crit boost 5s + (sentry shield) +
+        - ammo refil +
