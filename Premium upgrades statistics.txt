@@ -18,6 +18,7 @@ Scout - weapons - mini crits on back close range +
                 - capture rate - 18x
 
 Soldier - weapons - explosion radius - 100%
+                  - rocket specialist: on direct hit: maximum damage, stuns target, speed of rockets increase - 60%, explosion radius 60% P
                   - crits when airborne +
                   - damage when airborne - 1000%
                   - damage bonus as rage increases up to 25% - 900%
@@ -51,8 +52,8 @@ Pyro - weapons - damage on burning players - 200%
                - mini crits when players burn +
 
 Demo - weapons - blast radius - 900%
+               - projectile speed - 300% P
                - active sticky bombs - +76
-               - melee range - 400%
                - self damage push force - 900%
                - max charge time decrease - 95%
                - charge damage increase - 900%
